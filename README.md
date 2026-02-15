@@ -1,0 +1,1 @@
+# Vinylfo Releases  This repository hosts Vinylfo auto-update binaries.  **For updates:** Vinylfo will automatically check for and download updates from here.  **Manual download:** Download the latest vinylfo.exe from the Releases section.
